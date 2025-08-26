@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "../../dashboardd/frontend"
+		},
+		{
+			"path": "../../dashboardd/backend"
+		}
+	]
+}

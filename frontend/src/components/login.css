@@ -1,0 +1,13 @@
+/* login.css */
+.login-fade {
+  animation: loginFade 0.5s ease-out forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+@keyframes loginFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
